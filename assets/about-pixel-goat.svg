@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Pixel Dinh Mui 2027 Coding Goat">
+  <style>
+    .px { shape-rendering: crispEdges; }
+    .txt {
+      font-family: 'Courier New', Consolas, ui-monospace, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    @keyframes blinkEyes {
+      0%, 88%, 100% { transform: scaleY(1); }
+      92%, 96% { transform: scaleY(0.15); }
+    }
+    @keyframes steamUp {
+      0% { transform: translateY(0px); opacity: 0.9; }
+      100% { transform: translateY(-16px); opacity: 0; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes petalDrop {
+      0% { transform: translate(0px, -12px); opacity: 0; }
+      15% { opacity: 0.95; }
+      85% { opacity: 0.85; }
+      100% { transform: translate(6px, 148px); opacity: 0; }
+    }
+    .eyes { transform-origin: 110px 98px; animation: blinkEyes 4.2s steps(2, end) infinite; }
+    .steam1 { animation: steamUp 2.2s steps(4, end) infinite; }
+    .steam2 { animation: steamUp 2.2s steps(4, end) infinite 1.1s; }
+    .twA { animation: twinkle 1.6s steps(2, end) infinite; }
+    .twB { animation: twinkle 2.1s steps(2, end) infinite 0.7s; }
+    .pt1 { animation: petalDrop 4.6s linear infinite; }
+    .pt2 { animation: petalDrop 5.5s linear infinite 1.8s; }
+  </style>
+
+  <g class="px">
+    <!-- Background -->
+    <rect width="220" height="220" fill="#16080E"/>
+    <rect x="8" y="8" width="204" height="148" fill="#230C15"/>
+
+    <!-- Twinkling Stars / Sparks -->
+    <rect x="28" y="34" width="4" height="4" fill="#FFD166" class="twA"/>
+    <rect x="184" y="38" width="4" height="4" fill="#FF758F" class="twB"/>
+    <rect x="168" y="58" width="4" height="4" fill="#FFD166" class="twA"/>
+    <rect x="44" y="64" width="4" height="4" fill="#FFF3B0" class="twB"/>
+
+    <!-- Falling Mai & Dao Petals -->
+    <g class="pt1">
+      <rect x="34" y="12" width="4" height="4" fill="#FFD166"/>
+      <rect x="148" y="16" width="4" height="4" fill="#FF758F"/>
+      <rect x="192" y="10" width="4" height="4" fill="#FFD166"/>
+    </g>
+    <g class="pt2">
+      <rect x="64" y="10" width="4" height="4" fill="#FFB3C1"/>
+      <rect x="176" y="14" width="4" height="4" fill="#FFD166"/>
+    </g>
+
+    <!-- Mini Tet Lanterns at Top -->
+    <rect x="12" y="15" width="196" height="2" fill="#8C5835"/>
+    <!-- L1 -->
+    <rect x="36" y="17" width="8" height="8" fill="#E63946" class="twA"/>
+    <rect x="38" y="19" width="4" height="4" fill="#FFD166" class="twA"/>
+    <!-- L2 -->
+    <rect x="86" y="17" width="8" height="8" fill="#D90429" class="twB"/>
+    <rect x="88" y="19" width="4" height="4" fill="#FFF3B0" class="twB"/>
+    <!-- L3 -->
+    <rect x="136" y="17" width="8" height="8" fill="#E63946" class="twA"/>
+    <rect x="138" y="19" width="4" height="4" fill="#FFD166" class="twA"/>
+    <!-- L4 -->
+    <rect x="180" y="17" width="8" height="8" fill="#D90429" class="twB"/>
+    <rect x="182" y="19" width="4" height="4" fill="#FFF3B0" class="twB"/>
+
+    <!-- Wooden Desk -->
+    <rect x="8" y="156" width="204" height="12" fill="#6B3D1F"/>
+    <rect x="8" y="168" width="204" height="44" fill="#4A2814"/>
+    <rect x="8" y="156" width="204" height="4" fill="#8C5835"/>
+
+    <!-- Tiny Red Li Xi Envelope on Desk -->
+    <rect x="142" y="150" width="16" height="6" fill="#E63946"/>
+    <rect x="148" y="152" width="4" height="2" fill="#FFD166"/>
+
+    <!-- Pixel Goat (Dinh Mui) Body wearing Red Ao Dai -->
+    <rect x="82" y="118" width="56" height="38" fill="#C1121F"/>
+    <rect x="86" y="122" width="48" height="34" fill="#E63946"/>
+    <!-- Gold Ao Dai Center Trim & Pattern -->
+    <rect x="108" y="122" width="4" height="34" fill="#FFD166"/>
+    <rect x="100" y="132" width="6" height="6" fill="#FFD166" opacity="0.85"/>
+    <rect x="114" y="132" width="6" height="6" fill="#FFD166" opacity="0.85"/>
+    <!-- Little Fluffy Goat Tail -->
+    <rect x="138" y="138" width="8" height="8" fill="#FFF8E7"/>
+
+    <!-- Golden Collar / Scarf -->
+    <rect x="84" y="116" width="52" height="6" fill="#FFD166"/>
+    <rect x="88" y="118" width="44" height="2" fill="#FFF3B0"/>
+
+    <!-- Curved Golden Goat Horns -->
+    <rect x="86" y="54" width="8" height="14" fill="#D4A373"/>
+    <rect x="80" y="48" width="10" height="8" fill="#FFD166"/>
+    <rect x="76" y="52" width="6" height="6" fill="#D4A373"/>
+
+    <rect x="126" y="54" width="8" height="14" fill="#D4A373"/>
+    <rect x="130" y="48" width="10" height="8" fill="#FFD166"/>
+    <rect x="138" y="52" width="6" height="6" fill="#D4A373"/>
+
+    <!-- Fluffy Cream Forehead Tuft -->
+    <rect x="96" y="60" width="28" height="10" fill="#FFF8E7"/>
+    <rect x="102" y="56" width="16" height="6" fill="#FFF8E7"/>
+
+    <!-- Goat Ears (horizontal/slightly floppy) -->
+    <rect x="66" y="78" width="16" height="10" fill="#E9DEC9"/>
+    <rect x="68" y="80" width="10" height="6" fill="#F28482"/>
+    <rect x="138" y="78" width="16" height="10" fill="#E9DEC9"/>
+    <rect x="142" y="80" width="10" height="6" fill="#F28482"/>
+
+    <!-- Goat Head -->
+    <rect x="80" y="68" width="60" height="44" fill="#E9DEC9"/>
+    <rect x="84" y="72" width="52" height="36" fill="#FFF8E7"/>
+    <!-- Little Cute Goat Beard -->
+    <rect x="104" y="110" width="12" height="8" fill="#FFF8E7"/>
+    <rect x="106" y="114" width="8" height="6" fill="#E9DEC9"/>
+
+    <!-- Goat Face -->
+    <g class="eyes">
+      <rect x="92" y="88" width="8" height="10" fill="#16080E"/>
+      <rect x="94" y="90" width="3" height="3" fill="#FFD166"/>
+      <rect x="120" y="88" width="8" height="10" fill="#16080E"/>
+      <rect x="122" y="90" width="3" height="3" fill="#FFD166"/>
+    </g>
+    <!-- Rosy Cheeks -->
+    <rect x="86" y="98" width="6" height="4" fill="#FF758F" opacity="0.65"/>
+    <rect x="128" y="98" width="6" height="4" fill="#FF758F" opacity="0.65"/>
+    <!-- Nose & Smile -->
+    <rect x="107" y="98" width="6" height="4" fill="#F28482"/>
+    <rect x="103" y="102" width="4" height="3" fill="#5C3A21"/>
+    <rect x="113" y="102" width="4" height="3" fill="#5C3A21"/>
+    <!-- Hooves on Desk -->
+    <rect x="88" y="148" width="12" height="8" fill="#5C3A21"/>
+    <rect x="120" y="148" width="12" height="8" fill="#5C3A21"/>
+
+    <!-- Tiny Pixel Laptop (left) -->
+    <rect x="20" y="124" width="54" height="32" fill="#3D2618"/>
+    <rect x="24" y="128" width="46" height="24" fill="#16080E"/>
+    <!-- Code lines on Laptop -->
+    <rect x="28" y="132" width="18" height="3" fill="#2EC4B6"/>
+    <rect x="28" y="138" width="28" height="3" fill="#FFD166"/>
+    <rect x="28" y="144" width="22" height="3" fill="#E63946"/>
+    <rect x="16" y="152" width="62" height="4" fill="#6B3D1F"/>
+
+    <!-- Warm Tea Cup (Tra Nong) (right) -->
+    <rect x="164" y="134" width="24" height="22" fill="#FFD166"/>
+    <rect x="168" y="138" width="16" height="14" fill="#E63946"/>
+    <rect x="188" y="140" width="6" height="10" fill="#FFD166"/>
+    <rect x="188" y="143" width="3" height="4" fill="#230C15"/>
+    <!-- Animated Steam -->
+    <g class="steam1">
+      <rect x="170" y="122" width="4" height="6" fill="#FFF3B0"/>
+      <rect x="178" y="116" width="4" height="6" fill="#FFD166"/>
+    </g>
+    <g class="steam2">
+      <rect x="174" y="120" width="4" height="6" fill="#FFF8E7"/>
+    </g>
+
+    <!-- Bottom Caption Banner -->
+    <rect x="18" y="180" width="184" height="22" fill="#230C15"/>
+    <rect x="18" y="180" width="184" height="2" fill="#FFD166"/>
+    <rect x="18" y="200" width="184" height="2" fill="#FFD166"/>
+  </g>
+
+  <text x="110" y="195" text-anchor="middle" fill="#FFD166" font-size="11" font-weight="bold" class="txt">TẾT CODING · ĐINH MÙI</text>
+
+  <!-- Outer Pixel Border -->
+  <g class="px">
+    <rect x="0" y="0" width="220" height="4" fill="#FFD166"/>
+    <rect x="0" y="216" width="220" height="4" fill="#FFD166"/>
+    <rect x="0" y="0" width="4" height="220" fill="#FFD166"/>
+    <rect x="216" y="0" width="4" height="220" fill="#FFD166"/>
+
+    <rect x="0" y="0" width="12" height="4" fill="#E63946"/>
+    <rect x="0" y="0" width="4" height="12" fill="#E63946"/>
+    <rect x="208" y="0" width="12" height="4" fill="#E63946"/>
+    <rect x="216" y="0" width="4" height="12" fill="#E63946"/>
+    <rect x="0" y="216" width="12" height="4" fill="#2EC4B6"/>
+    <rect x="0" y="208" width="4" height="12" fill="#2EC4B6"/>
+    <rect x="208" y="216" width="12" height="4" fill="#2EC4B6"/>
+    <rect x="216" y="208" width="4" height="12" fill="#2EC4B6"/>
+  </g>
+</svg>
