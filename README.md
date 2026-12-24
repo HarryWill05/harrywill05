@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Huy — harrywill05 — Cute Pixel Tết Night Market 2027" />
+  <img src="./assets/pixel-hero.svg" width="100%" alt="Huy — HarryWill05 — Cute Pixel Tết Night Market 2027" />
 </p>
 
 <p align="center">
-  <img src="./assets/countdown-strip.svg" width="100%" alt="Pixel RPG Tết 2027 Countdown Quest Bar" />
+  <img src="./assets/pixel-quest.svg" width="100%" alt="Pixel RPG Tết 2027 Countdown Quest Bar" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Pixel Blossom Divider" />
+  <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Blossom Divider" />
 </p>
 
 <div align="center">
@@ -28,7 +28,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Pixel Blossom Divider" />
+  <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Blossom Divider" />
 </p>
 
 <div align="center">
@@ -43,7 +43,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Pixel Blossom Divider" />
+  <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Blossom Divider" />
 </p>
 
 <div align="center">

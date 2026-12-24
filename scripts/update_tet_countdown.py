@@ -1,12 +1,12 @@
-"""Update Tết Nguyên Đán 2027 (Đinh Mùi) countdown inside hero-banner.svg and countdown-strip.svg."""
+"""Update Tết Nguyên Đán 2027 (Đinh Mùi) countdown inside pixel-hero.svg and pixel-quest.svg."""
 
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
-HERO_SVG_PATH = ROOT / "assets" / "hero-banner.svg"
-STRIP_SVG_PATH = ROOT / "assets" / "countdown-strip.svg"
+HERO_SVG_PATH = ROOT / "assets" / "pixel-hero.svg"
+STRIP_SVG_PATH = ROOT / "assets" / "pixel-quest.svg"
 
 VN_TZ = timezone(timedelta(hours=7))
 LUNAR_YEAR_START = date(2026, 2, 17)  # Mùng 1 Tết Bính Ngọ 2026
@@ -130,7 +130,7 @@ def main() -> None:
         STRIP_SVG_PATH.write_text(strip_new, encoding="utf-8")
 
     print(f"Date (GMT+7): {today.isoformat()} | {state['pill']} | {state['pct_label']}")
-    print(f"Updated hero-banner.svg={hero_changed}, countdown-strip.svg={strip_changed}")
+    print(f"Updated pixel-hero.svg={hero_changed}, pixel-quest.svg={strip_changed}")
 
 
 if __name__ == "__main__":
