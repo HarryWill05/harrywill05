@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update countdown in README and hero banner SVG
+      - name: Update Tết 2027 countdown SVGs
         run: python scripts/update_tet_countdown.py
 
       - name: Commit and push if changed
@@ -29,7 +29,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md assets/hero-banner.svg
+            git add assets/hero-banner.svg assets/countdown-strip.svg
             git commit -m "chore: update Tet 2027 countdown"
             git push
           else

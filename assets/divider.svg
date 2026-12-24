@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="960" height="28" role="img" aria-label="Minimal Gold Hairline Divider">
+  <defs>
+    <linearGradient id="hairL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8C170" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E8C170" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="hairR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8C170" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E8C170" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="14" x2="444" y2="14" stroke="url(#hairL)" stroke-width="1"/>
+  <line x1="516" y1="14" x2="940" y2="14" stroke="url(#hairR)" stroke-width="1"/>
+
+  <!-- Minimal Traditional Knot / Diamond Emblem -->
+  <circle cx="456" cy="14" r="2" fill="#E8C170" opacity="0.65"/>
+  <polygon points="480,6 488,14 480,22 472,14" fill="none" stroke="#E8C170" stroke-width="1.2"/>
+  <polygon points="480,10 484,14 480,18 476,14" fill="#C81D25"/>
+  <circle cx="504" cy="14" r="2" fill="#E8C170" opacity="0.65"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 92" width="960" height="92" role="img" aria-label="Tet Dinh Mui 2027 Countdown Progress Strip">
+  <defs>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#140A0E"/>
+      <stop offset="50%" stop-color="#1C0D14"/>
+      <stop offset="100%" stop-color="#140A0E"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C81D25"/>
+      <stop offset="65%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#F5D996"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Container -->
+  <rect x="0.75" y="0.75" width="958.5" height="90.5" rx="14" fill="url(#stripBg)" stroke="#3D2229" stroke-width="1.2"/>
+
+  <!-- Left Counter Badge -->
+  <text id="countdown-num" x="56" y="47" text-anchor="middle" fill="#F5D996" font-size="32" font-weight="700" class="serif">44</text>
+  <text id="countdown-unit" x="56" y="66" text-anchor="middle" fill="#C9A89C" font-size="10" letter-spacing="1.6" class="sans">NGÀY NỮA</text>
+
+  <!-- Vertical Separator -->
+  <line x1="108" y1="20" x2="108" y2="72" stroke="#3D2229" stroke-width="1"/>
+
+  <!-- Center Timeline & Progress Bar -->
+  <text id="countdown-title" x="132" y="34" fill="#FBF3E4" font-size="13.5" font-weight="600" class="sans">Hành trình đón Tết Nguyên Đán Đinh Mùi 2027</text>
+  <text id="countdown-pct" x="928" y="34" text-anchor="end" fill="#E8C170" font-size="11.5" font-weight="600" class="mono">88% năm cũ</text>
+
+  <!-- Track -->
+  <rect x="132" y="45" width="796" height="8" rx="4" fill="#2C161D"/>
+  <!-- Dynamic Fill Bar (width updated by Action, max 796) -->
+  <rect id="countdown-bar" x="132" y="45" width="697" height="8" rx="4" fill="url(#barFill)"/>
+  <!-- Glowing Marker Tip -->
+  <circle id="countdown-dot" cx="829" cy="49" r="5" fill="#FFF2CC" stroke="#C81D25" stroke-width="2"/>
+
+  <!-- Daily Wish & Updated Date -->
+  <text id="countdown-wish" x="132" y="74" fill="#B89B8F" font-size="11.5" font-style="italic" class="serif">“Đón năm mới rạng rỡ, giữ vững đam mê và thật nhiều may mắn.”</text>
+  <text id="countdown-date" x="928" y="74" text-anchor="end" fill="#7D625E" font-size="10" class="mono">cập nhật 24/12/2026 · GMT+7</text>
+</svg>
