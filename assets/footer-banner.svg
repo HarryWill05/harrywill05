@@ -63,21 +63,21 @@
     <rect x="914" y="52" width="14" height="12" fill="#E63946"/>
     <rect x="918" y="55" width="6" height="6" fill="#FFD166"/>
 
-    <!-- Tiny Cute Sitting Goat Silhouette (bottom-left) -->
-    <rect x="212" y="66" width="12" height="10" fill="#FFF8E7"/>
-    <rect x="210" y="62" width="4" height="4" fill="#FFD166"/>
-    <rect x="220" y="62" width="4" height="4" fill="#FFD166"/>
-    <rect x="214" y="76" width="14" height="8" fill="#E63946"/>
+    <!-- Tiny Cute Sitting Goat Silhouette (bottom-left, clear of text) -->
+    <rect x="136" y="66" width="12" height="10" fill="#FFF8E7"/>
+    <rect x="134" y="62" width="4" height="4" fill="#FFD166"/>
+    <rect x="144" y="62" width="4" height="4" fill="#FFD166"/>
+    <rect x="138" y="76" width="14" height="8" fill="#E63946"/>
 
-    <!-- Tiny Cute Flower Pot (bottom-right) -->
-    <rect x="742" y="74" width="14" height="10" fill="#C92A37"/>
-    <rect x="740" y="64" width="18" height="10" fill="#FF8FA3"/>
-    <rect x="746" y="60" width="6" height="6" fill="#FFF0F3"/>
+    <!-- Tiny Cute Flower Pot (bottom-right, clear of text) -->
+    <rect x="814" y="74" width="14" height="10" fill="#C92A37"/>
+    <rect x="812" y="64" width="18" height="10" fill="#FF8FA3"/>
+    <rect x="818" y="60" width="6" height="6" fill="#FFF0F3"/>
   </g>
 
   <!-- Centered Text -->
   <text x="480" y="48" text-anchor="middle" fill="#FFF8E7" font-size="18" font-weight="bold" letter-spacing="1.0" class="txt">♥ CHÚC MỪNG NĂM MỚI · ĐINH MÙI 2027 ♥</text>
-  <text x="480" y="70" text-anchor="middle" fill="#FFE082" font-size="12" letter-spacing="0.6" class="txt">thanks for visiting my little corner of github — huy (@harrywill05)</text>
+  <text x="480" y="70" text-anchor="middle" fill="#FFE082" font-size="12" letter-spacing="0.5" class="txt">thanks for visiting my github — huy (@harrywill05)</text>
 
   <!-- Crisp Outer Border -->
   <g class="px">

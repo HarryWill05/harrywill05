@@ -34,7 +34,7 @@
 <div align="center">
   <sub><code>★ QUEST LOG &amp; STATS ★</code></sub>
   <br /><br />
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=harrywill05&bg_color=1C0C22&color=FFE082&line=FF758F&point=FFD166&area=true&area_color=E63946&hide_border=false&custom_title=Activity%20Wave%20%E2%80%94%20harrywill05" alt="harrywill05 Activity Graph" />
+  <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=harrywill05&bg_color=1C0C22&color=FFE082&line=FF758F&point=FFD166&area=true&area_color=E63946&radius=4&hide_border=false&custom_title=Activity%20Wave%20%E2%80%94%20harrywill05" alt="harrywill05 Activity Graph" />
   <br /><br />
   <img height="156" src="https://streak-stats.demolab.com/?user=harrywill05&hide_border=false&border_radius=4&background=1C0C22&border=FFD166&stroke=4D2638&ring=FF758F&fire=FFD166&currStreakNum=FFF8E7&sideNums=FFF8E7&currStreakLabel=7CE0C3&sideLabels=FFB5C2&dates=A9829C" alt="harrywill05 GitHub Streak" />
   <img height="156" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harrywill05&layout=donut&langs_count=5&hide_border=false&border_radius=4&bg_color=1C0C22&border_color=FF758F&title_color=FFD166&text_color=FFF8E7" alt="harrywill05 Top Languages" />
