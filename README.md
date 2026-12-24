@@ -10,6 +10,16 @@
   <img src="./assets/profile-card.svg" width="100%" alt="Huy — Đinh Mùi 2027 RPG Character Card" />
 </p>
 
+<div align="center">
+  <sub><code>★ ABOUT ME ★</code></sub>
+  <br /><br />
+  <p>
+    Hi, I'm <strong>Huy</strong> (<code>@harrywill05</code>) — building across <strong>Software Engineering</strong>, <strong>Data</strong>, and <strong>AI</strong>.<br />
+    Turning ideas into clean applications, uncovering insights from data, and experimenting with intelligent systems.<br />
+    <sub>Always happy to chat, learn together, and collaborate on cool projects — especially over warm Tết tea 🍵</sub>
+  </p>
+</div>
+
 <p align="center">
   <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Blossom Divider" />
 </p>
