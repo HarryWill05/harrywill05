@@ -1,21 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="960" height="28" role="img" aria-label="Minimal Gold Hairline Divider">
-  <defs>
-    <linearGradient id="hairL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8C170" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#E8C170" stop-opacity="0.65"/>
-    </linearGradient>
-    <linearGradient id="hairR" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8C170" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#E8C170" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 26" width="960" height="26" role="img" aria-label="Cute Pixel Blossom Sparkle Divider">
+  <style>
+    .px { shape-rendering: crispEdges; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .b1 { animation: blink 1.8s steps(2, end) infinite; }
+    .b2 { animation: blink 2.2s steps(2, end) infinite 0.7s; }
+  </style>
+  <g class="px">
+    <!-- Subtle Dotted Pixel Path -->
+    <rect x="40" y="12" width="380" height="2" fill="#4D2638"/>
+    <rect x="540" y="12" width="380" height="2" fill="#4D2638"/>
 
-  <line x1="20" y1="14" x2="444" y2="14" stroke="url(#hairL)" stroke-width="1"/>
-  <line x1="516" y1="14" x2="940" y2="14" stroke="url(#hairR)" stroke-width="1"/>
+    <!-- Scattered Cute Petals / Sparkles -->
+    <rect x="110" y="10" width="6" height="6" fill="#FF8FA3" class="b1"/>
+    <rect x="210" y="11" width="4" height="4" fill="#FFD166" class="b2"/>
+    <rect x="310" y="10" width="6" height="6" fill="#FFD166" class="b1"/>
+    <rect x="394" y="11" width="4" height="4" fill="#7CE0C3" class="b2"/>
 
-  <!-- Minimal Traditional Knot / Diamond Emblem -->
-  <circle cx="456" cy="14" r="2" fill="#E8C170" opacity="0.65"/>
-  <polygon points="480,6 488,14 480,22 472,14" fill="none" stroke="#E8C170" stroke-width="1.2"/>
-  <polygon points="480,10 484,14 480,18 476,14" fill="#C81D25"/>
-  <circle cx="504" cy="14" r="2" fill="#E8C170" opacity="0.65"/>
+    <!-- Center Cute Pixel Blossom Trio -->
+    <g transform="translate(466, 4)">
+      <!-- Left small golden mai -->
+      <rect x="-18" y="6" width="4" height="4" fill="#FFD166"/>
+      <rect x="-22" y="10" width="12" height="4" fill="#FFD166"/>
+      <rect x="-18" y="14" width="4" height="4" fill="#FFD166"/>
+      <rect x="-18" y="10" width="4" height="4" fill="#E63946"/>
+      <!-- Center red/gold pixel diamond star -->
+      <rect x="12" y="0" width="4" height="18" fill="#FFD166" class="b1"/>
+      <rect x="6" y="6" width="16" height="6" fill="#FF758F" class="b1"/>
+      <rect x="10" y="6" width="8" height="6" fill="#FFF8DC"/>
+      <!-- Right small pink đào -->
+      <rect x="42" y="6" width="4" height="4" fill="#FF8FA3"/>
+      <rect x="38" y="10" width="12" height="4" fill="#FF8FA3"/>
+      <rect x="42" y="14" width="4" height="4" fill="#FF8FA3"/>
+      <rect x="42" y="10" width="4" height="4" fill="#FFD166"/>
+    </g>
+
+    <rect x="562" y="11" width="4" height="4" fill="#7CE0C3" class="b2"/>
+    <rect x="644" y="10" width="6" height="6" fill="#FFD166" class="b1"/>
+    <rect x="746" y="11" width="4" height="4" fill="#FFD166" class="b2"/>
+    <rect x="844" y="10" width="6" height="6" fill="#FF8FA3" class="b1"/>
+  </g>
 </svg>

@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-label="Huy RPG Character Card - Dinh Mui 2027">
+  <style>
+    .px { shape-rendering: crispEdges; }
+    .txt {
+      font-family: 'Courier New', Consolas, ui-monospace, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    @keyframes blinkEyes {
+      0%, 86%, 100% { transform: scaleY(1); }
+      91%, 96% { transform: scaleY(0.15); }
+    }
+    @keyframes steamUp {
+      0% { transform: translateY(0px); opacity: 0.9; }
+      100% { transform: translateY(-14px); opacity: 0; }
+    }
+    @keyframes floatHeart {
+      0%, 100% { transform: translateY(0px); opacity: 1; }
+      50% { transform: translateY(-5px); opacity: 0.7; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes petalDrop {
+      0% { transform: translate(0px, -10px); opacity: 0; }
+      18% { opacity: 0.95; }
+      85% { opacity: 0.85; }
+      100% { transform: translate(-8px, 146px); opacity: 0; }
+    }
+    .eyes { transform-origin: 122px 104px; animation: blinkEyes 4.0s steps(2, end) infinite; }
+    .st1 { animation: steamUp 2.1s steps(4, end) infinite; }
+    .st2 { animation: steamUp 2.1s steps(4, end) infinite 1.05s; }
+    .hrt { animation: floatHeart 1.8s steps(2, end) infinite; }
+    .tw1 { animation: twinkle 1.8s steps(2, end) infinite; }
+    .tw2 { animation: twinkle 2.3s steps(2, end) infinite 0.7s; }
+    .pt1 { animation: petalDrop 4.8s linear infinite; }
+    .pt2 { animation: petalDrop 5.6s linear infinite 2.0s; }
+  </style>
+
+  <g class="px">
+    <!-- Outer RPG Frame -->
+    <rect x="0" y="0" width="960" height="228" fill="#FFD166"/>
+    <rect x="4" y="4" width="952" height="220" fill="#230E24"/>
+
+    <!-- LEFT PORTRAIT WINDOW: Cute Pixel Baby Goat (Đinh Mùi 2027) -->
+    <rect x="18" y="18" width="208" height="192" fill="#FF758F"/>
+    <rect x="22" y="22" width="200" height="184" fill="#1C0C22"/>
+    <rect x="22" y="22" width="200" height="134" fill="#2F132C"/>
+
+    <!-- Tiny Stars & Falling Petals inside Portrait -->
+    <rect x="42" y="40" width="4" height="4" fill="#FFE082" class="tw1"/>
+    <rect x="196" y="48" width="4" height="4" fill="#FFB5C2" class="tw2"/>
+    <rect x="182" y="72" width="4" height="4" fill="#FFE082" class="tw1"/>
+    <rect x="58" y="76" width="4" height="4" fill="#FFF8DC" class="tw2"/>
+    <g class="pt1">
+      <rect x="48" y="26" width="4" height="4" fill="#FFD166"/>
+      <rect x="168" y="30" width="4" height="4" fill="#FF8FA3"/>
+    </g>
+    <g class="pt2">
+      <rect x="92" y="26" width="4" height="4" fill="#FFB5C2"/>
+      <rect x="200" y="28" width="4" height="4" fill="#FFD166"/>
+    </g>
+
+    <!-- Cute Floating Pixel Heart beside Goat -->
+    <g class="hrt" transform="translate(174, 62)">
+      <rect x="2" y="0" width="4" height="4" fill="#FF758F"/>
+      <rect x="10" y="0" width="4" height="4" fill="#FF758F"/>
+      <rect x="0" y="4" width="16" height="4" fill="#FF758F"/>
+      <rect x="2" y="8" width="12" height="4" fill="#FF5A67"/>
+      <rect x="6" y="12" width="4" height="4" fill="#E63946"/>
+    </g>
+
+    <!-- Wooden Desk inside Portrait -->
+    <rect x="22" y="156" width="200" height="8" fill="#B56E42"/>
+    <rect x="22" y="164" width="200" height="42" fill="#6E3B23"/>
+    <rect x="22" y="164" width="200" height="4" fill="#8C4F2C"/>
+
+    <!-- Baby Goat Body (Red Ao Dai + Gold Trim) -->
+    <rect x="94" y="122" width="56" height="34" fill="#C92A37"/>
+    <rect x="98" y="126" width="48" height="30" fill="#E63946"/>
+    <rect x="120" y="126" width="4" height="30" fill="#FFD166"/>
+    <rect x="110" y="136" width="6" height="6" fill="#FFD166" opacity="0.85"/>
+    <rect x="128" y="136" width="6" height="6" fill="#FFD166" opacity="0.85"/>
+    <rect x="96" y="120" width="52" height="6" fill="#FFD166"/>
+    <!-- Cute Goat Tail -->
+    <rect x="150" y="140" width="8" height="8" fill="#FFF8E7"/>
+
+    <!-- Cute Khan Dong (Traditional Vietnamese Headband) -->
+    <rect x="92" y="64" width="60" height="10" fill="#E63946"/>
+    <rect x="96" y="62" width="52" height="4" fill="#FF5A67"/>
+    <rect x="94" y="72" width="56" height="2" fill="#FFD166"/>
+    <rect x="118" y="65" width="8" height="6" fill="#FFD166"/>
+
+    <!-- Curved Golden Goat Horns -->
+    <rect x="98" y="52" width="8" height="12" fill="#D4A373"/>
+    <rect x="92" y="46" width="10" height="8" fill="#FFD166"/>
+    <rect x="88" y="50" width="6" height="6" fill="#D4A373"/>
+
+    <rect x="138" y="52" width="8" height="12" fill="#D4A373"/>
+    <rect x="142" y="46" width="10" height="8" fill="#FFD166"/>
+    <rect x="150" y="50" width="6" height="6" fill="#D4A373"/>
+
+    <!-- Floppy Cute Goat Ears -->
+    <rect x="78" y="82" width="16" height="10" fill="#EEDFCB"/>
+    <rect x="80" y="84" width="10" height="6" fill="#FF8FA3"/>
+    <rect x="150" y="82" width="16" height="10" fill="#EEDFCB"/>
+    <rect x="154" y="84" width="10" height="6" fill="#FF8FA3"/>
+
+    <!-- Goat Head & Little Beard -->
+    <rect x="92" y="74" width="60" height="44" fill="#EEDFCB"/>
+    <rect x="96" y="78" width="52" height="36" fill="#FFF8E7"/>
+    <rect x="116" y="114" width="12" height="8" fill="#FFF8E7"/>
+    <rect x="118" y="118" width="8" height="4" fill="#EEDFCB"/>
+
+    <!-- Blinking Eyes -->
+    <g class="eyes">
+      <rect x="104" y="94" width="8" height="10" fill="#1C0C22"/>
+      <rect x="106" y="96" width="3" height="3" fill="#FFD166"/>
+      <rect x="132" y="94" width="8" height="10" fill="#1C0C22"/>
+      <rect x="134" y="96" width="3" height="3" fill="#FFD166"/>
+    </g>
+    <!-- Rosy Cheeks & Cute Mouth -->
+    <rect x="98" y="104" width="6" height="4" fill="#FF8FA3" opacity="0.75"/>
+    <rect x="140" y="104" width="6" height="4" fill="#FF8FA3" opacity="0.75"/>
+    <rect x="119" y="104" width="6" height="4" fill="#FF758F"/>
+    <rect x="115" y="108" width="4" height="3" fill="#5D3329"/>
+    <rect x="125" y="108" width="4" height="3" fill="#5D3329"/>
+    <!-- Hooves on Desk -->
+    <rect x="100" y="148" width="12" height="8" fill="#5D3329"/>
+    <rect x="132" y="148" width="12" height="8" fill="#5D3329"/>
+
+    <!-- Tiny Pixel Laptop -->
+    <rect x="34" y="128" width="52" height="28" fill="#3B2335"/>
+    <rect x="38" y="132" width="44" height="20" fill="#1C0C22"/>
+    <rect x="42" y="136" width="18" height="3" fill="#7CE0C3"/>
+    <rect x="42" y="142" width="26" height="3" fill="#FFD166"/>
+    <rect x="42" y="147" width="20" height="3" fill="#FF758F"/>
+    <rect x="30" y="152" width="60" height="4" fill="#5B3952"/>
+
+    <!-- Cute Warm Tea Cup -->
+    <rect x="174" y="136" width="22" height="20" fill="#FFD166"/>
+    <rect x="178" y="140" width="14" height="12" fill="#E63946"/>
+    <rect x="196" y="142" width="6" height="8" fill="#FFD166"/>
+    <rect x="196" y="144" width="3" height="4" fill="#2F132C"/>
+    <g class="st1">
+      <rect x="178" y="124" width="4" height="6" fill="#FFF8DC"/>
+      <rect x="186" y="118" width="4" height="6" fill="#FFE082"/>
+    </g>
+    <g class="st2">
+      <rect x="182" y="122" width="4" height="6" fill="#FFF8DC"/>
+    </g>
+
+    <!-- Portrait Name Ribbon -->
+    <rect x="36" y="176" width="172" height="22" fill="#1C0C22"/>
+    <rect x="36" y="176" width="172" height="2" fill="#FFD166"/>
+    <rect x="36" y="196" width="172" height="2" fill="#FFD166"/>
+
+    <!-- RIGHT SIDE: RPG Character Stats & Quest Log (Totally Unique!) -->
+    <!-- Header Bar -->
+    <rect x="246" y="20" width="694" height="28" fill="#3B162D"/>
+    <rect x="246" y="46" width="694" height="2" fill="#FFD166"/>
+
+    <!-- Divider inside Right Panel -->
+    <rect x="614" y="64" width="2" height="142" fill="#4D2638"/>
+
+    <!-- Mini RPG Stat Bars (bottom-right) -->
+    <!-- CODE bar -->
+    <rect x="698" y="80" width="192" height="12" fill="#140717"/>
+    <rect x="700" y="82" width="160" height="8" fill="#7CE0C3"/>
+    <rect x="700" y="82" width="160" height="3" fill="#B6F5E1"/>
+    <!-- TEA bar -->
+    <rect x="698" y="114" width="192" height="12" fill="#140717"/>
+    <rect x="700" y="116" width="146" height="8" fill="#FFD166"/>
+    <rect x="700" y="116" width="146" height="3" fill="#FFF3B0"/>
+    <!-- LUCK bar -->
+    <rect x="698" y="148" width="192" height="12" fill="#140717"/>
+    <rect x="700" y="150" width="186" height="8" fill="#FF758F"/>
+    <rect x="700" y="150" width="186" height="3" fill="#FFC2D1"/>
+
+    <!-- Cute Tiny Pixel Lì Xì Buff Box -->
+    <rect x="636" y="176" width="286" height="28" fill="#3B162D"/>
+    <rect x="636" y="176" width="4" height="28" fill="#E63946"/>
+    <rect x="918" y="176" width="4" height="28" fill="#E63946"/>
+  </g>
+
+  <!-- Portrait Ribbon Text -->
+  <text x="122" y="191" text-anchor="middle" fill="#FFD166" font-size="11" font-weight="bold" class="txt">LV.27 · ĐINH MÙI</text>
+
+  <!-- RPG Header Text -->
+  <text x="260" y="38" fill="#FFD166" font-size="12.5" font-weight="bold" letter-spacing="1.0" class="txt">★ PLAYER PROFILE  //  HARRYWILL05</text>
+  <text x="926" y="38" text-anchor="end" fill="#FFB5C2" font-size="11" font-weight="bold" class="txt">TẾT EDITION 2027</text>
+
+  <!-- Left Column: Character Info -->
+  <g font-size="13" class="txt">
+    <text x="252" y="84" fill="#FFB5C2" font-weight="bold">NAME  :</text>
+    <text x="328" y="84" fill="#FFF8E7" font-weight="bold">Huy</text>
+
+    <text x="252" y="114" fill="#FFB5C2" font-weight="bold">CLASS :</text>
+    <text x="328" y="114" fill="#FFF8E7">Developer &amp; Learner</text>
+
+    <text x="252" y="144" fill="#FFB5C2" font-weight="bold">BASE  :</text>
+    <text x="328" y="144" fill="#7CE0C3">Vietnam · GMT+7</text>
+
+    <text x="252" y="174" fill="#FFB5C2" font-weight="bold">QUEST :</text>
+    <text x="328" y="174" fill="#FFE082">Clean code &amp; cool apps</text>
+
+    <text x="252" y="202" fill="#FFB5C2" font-weight="bold">MAIL  :</text>
+    <text x="328" y="202" fill="#FFF8E7" font-size="11.5">huydaothe835@gmail.com</text>
+  </g>
+
+  <!-- Right Column: Cute Stat Bars -->
+  <g font-size="12" font-weight="bold" class="txt">
+    <text x="636" y="90" fill="#7CE0C3">CODE</text>
+    <text x="900" y="90" fill="#FFF8E7">84</text>
+
+    <text x="636" y="124" fill="#FFD166">TEA</text>
+    <text x="900" y="124" fill="#FFF8E7">77</text>
+
+    <text x="636" y="158" fill="#FF758F">LUCK</text>
+    <text x="900" y="158" fill="#FFD166">99+</text>
+  </g>
+
+  <text x="779" y="194" text-anchor="middle" fill="#FFE082" font-size="11" font-weight="bold" class="txt">BUFF: +99% Lì Xì &amp; Bug-Free Builds</text>
+</svg>
